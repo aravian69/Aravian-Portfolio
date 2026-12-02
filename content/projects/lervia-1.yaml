@@ -1,0 +1,15 @@
+hidden: false
+title: LERVIA
+cat: motion
+brand: LERVIA
+ratio: portrait
+desc: AI VIDEO
+thumbnail: >-
+  https://vz-cbc45619-72d.b-cdn.net/5f00a8ee-eb2b-463f-aa39-343e3f744181/thumbnail.jpg
+media:
+  discriminant: video
+  value:
+    videoUrl: >-
+      https://player.mediadelivery.net/play/657161/5f00a8ee-eb2b-463f-aa39-343e3f744181
+tools: Seedance
+year: 2026
