@@ -1,9 +1,11 @@
 hidden: false
-title: Teh Celup AI
+title: Lervia AI
 cat: ai
 brand: Teh Celup Sosro
 ratio: portrait
 desc: 'Ai video '
+thumbnail: >-
+  https://vz-cbc45619-72d.b-cdn.net/33cfe974-8789-4d1a-a792-65c47e0ad306/thumbnail.jpg
 media:
   discriminant: video
   value:
