@@ -52,6 +52,7 @@ export default async function ManagePage() {
                 style={src ? { backgroundImage: `url(${src})` } : undefined}
               >
                 <span className={styles.badge}>{catLabel(p.cat)}</span>
+                {p.guidance && <span className={styles.guideBadge}>Guidance</span>}
                 {p.hidden && (
                   <span className={styles.hiddenBadge}>
                     <svg

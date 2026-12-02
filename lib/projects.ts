@@ -37,6 +37,8 @@ export interface Project {
   year?: number;
   /** When true, hidden from the public site but still editable in the CMS / /manage. */
   hidden?: boolean;
+  /** Reference / guide for production, not a finished published work; shown with a "Guidance" badge. */
+  guidance?: boolean;
 }
 
 /**

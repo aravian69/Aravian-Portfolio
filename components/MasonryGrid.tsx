@@ -282,6 +282,7 @@ function ProjectModal({
         <span className="project-modal-title">{project.title}</span>
         <ul className="project-modal-facts">
           <li>{CATEGORIES.find((c) => c.id === project.cat)?.label ?? project.cat}</li>
+          {project.guidance && <li>Guidance for production</li>}
           {project.desc && <li>{project.desc}</li>}
           {project.tools && <li>{project.tools}</li>}
           {project.year && <li>{project.year}</li>}
@@ -725,6 +726,9 @@ export default function MasonryGrid({
                     </svg>
                     <span>Before / After</span>
                   </div>
+                )}
+                {item.guidance && (
+                  <div className="item-guide-badge" aria-hidden="true">Guidance</div>
                 )}
                 {item.images && item.images.length > 1 && (
                   <div className="item-stack-badge" aria-hidden="true">

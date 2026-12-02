@@ -2159,6 +2159,28 @@ nav {
   border-color: rgba(var(--accent2-rgb), 0.4);
 }
 
+/* Guidance badge: a reference for production, not finished work. Amber so it
+   reads as different from the lime Before/After badge; sits under that one
+   when a card has both. */
+.item-guide-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 9px;
+  background: oklch(78% 0.15 75 / 0.88);
+  color: oklch(18% 0.04 75);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+  z-index: 2;
+  pointer-events: none;
+}
+.item-ba-badge + .item-guide-badge { top: 40px; }
+
 /* Slideshow */
 .project-modal-slideshow {
   position: relative;

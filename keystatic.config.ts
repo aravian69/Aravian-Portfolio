@@ -27,6 +27,11 @@ export default config({
           description: 'When on, this project is hidden from the public site (Work grid). It stays in the CMS so you can show it again anytime.',
           defaultValue: false,
         }),
+        guidance: fields.checkbox({
+          label: 'Guidance for production',
+          description: 'Tick this if the piece is a reference / guide for production and not a finished, published work. The card shows a "Guidance" badge on its thumbnail so visitors can tell the two apart. Untick it when the final version is published.',
+          defaultValue: false,
+        }),
         title: fields.slug({
           name: { label: 'Title', validation: { isRequired: true } },
           slug: {

@@ -123,6 +123,20 @@
   backdrop-filter: blur(4px);
 }
 
+.guideBadge {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: #f2b84b;
+  color: #2a1c00;
+}
+
 .hiddenBadge {
   position: absolute;
   top: 8px;

@@ -85,6 +85,7 @@ export async function getAllProjects(): Promise<Project[]> {
         tools: entry.tools || undefined,
         year: entry.year ?? undefined,
         hidden: entry.hidden ?? false,
+        guidance: entry.guidance ?? false,
       };
     })
     .sort((a, b) => a.id.localeCompare(b.id));
@@ -163,7 +164,8 @@ export async function getReelSource(): Promise<{ playable: Project[]; chosen: Pr
   const chosen = (home?.reelClips ?? [])
     .map((id) => (id ? byId.get(id) : undefined))
     .filter((p): p is Project => !!p);
-  return { playable, chosen, auto: autoPickReel(playable) };
+  // The automatic pick never uses guidance pieces; they aren't finished work.
+  return { playable, chosen, auto: autoPickReel(playable.filter((p) => !p.guidance)) };
 }
 
 /**
