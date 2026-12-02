@@ -1,0 +1,13 @@
+hidden: false
+title: Teh Celup AI
+cat: ai
+brand: Teh Celup Sosro
+ratio: portrait
+desc: 'Ai video '
+media:
+  discriminant: video
+  value:
+    videoUrl: >-
+      https://player.mediadelivery.net/play/657161/33cfe974-8789-4d1a-a792-65c47e0ad306
+tools: Seedance, Davinci Resolve
+year: 2026
